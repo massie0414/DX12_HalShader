@@ -1,0 +1,9 @@
+* text=auto
+
+# Visual Studio のファイルは CRLF で扱う
+*.sln              text eol=crlf
+*.vcxproj          text eol=crlf
+*.vcxproj.filters  text eol=crlf
+
+*.png binary
+*.jpg binary

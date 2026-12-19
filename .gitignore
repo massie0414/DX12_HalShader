@@ -1,0 +1,16 @@
+# Visual Studio
+.vs/
+*.user
+*.suo
+*.aps
+*.VC.db
+*.VC.opendb
+ipch/
+
+# ビルド出力
+bin/
+obj/
+x64/
+
+# アプリが保存するスクリーンショット
+Screenshots/
